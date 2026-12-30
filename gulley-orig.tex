@@ -1,0 +1,128 @@
+\documentclass[10pt,twocolumn]{article}
+\usepackage[utf8]{inputenc}
+\usepackage{amsmath, amssymb, amsfonts}
+\usepackage{geometry}
+\usepackage{fancyhdr}
+\usepackage{indentfirst} %
+\usepackage{graphicx}
+\usepackage{float}
+\usepackage{xurl}
+
+\geometry{letterpaper, margin=0.75in, top=1in, headsep=10pt}
+
+% --- RUNNING HEADER SETUP ---
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[C]{\small\textit{Journal of Science \& Engineering (2027)}}
+\renewcommand{\headrulewidth}{0.4pt}
+
+\title{The Effect of Launch Angle on the Projectile Motion of a Marble}
+\author{%
+\begin{tabular}[t]{c}
+ Lucy Gulley, Bheshaja Koduri, Hailey Perle, Neha Selvadhurai \\[4pt]
+ \normalsize \textsf{\textit{Science \& Engineering Magnet Program, Manalapan High School, NJ 07726 USA}}
+ \end{tabular}}
+\date{9 October 2026; Revised 7 December 2026}
+
+\begin{document}
+\twocolumn[{
+\maketitle
+\thispagestyle{fancy}
+\begin{center}
+\begin{minipage}{0.95\textwidth}
+\small
+\indent This experiment investigated the relationship between launch angle and horizontal range using a marble with a radius of 8 mm that was launched on a flat tabletop using a spring-loaded launcher. Five trials were conducted across the 12 distinct angles ranging from 0° to 82.5° in increments of 7.5°. Based on the kinematic equation $R = \frac{v_\theta^2 \sin(2\theta)}{g}$, it was hypothesized that horizontal range would be proportional to $sin(2\theta)$, with a maximum range at 45°. The data supported the hypothesis, yielding the equation $y=1.63sin(2x)$, where y is the horizontal range in meters and x is the launch angle in degrees, with the maximum range measured at 45°. 
+
+\end{minipage}
+\end{center}
+\vspace{1em}
+}]
+
+\section*{I. Introduction}
+\indent Projectile motion occurs when an object travels through a two-dimensional plane under the influence of gravity, while the horizontal motion has a constant velocity $v_{0x} = v_0\cos\theta$  and vertical motion under constant downward acceleration $v_{0y} = v_0\sin\theta - gt$ \cite{openstax, tipler} For a launch speed $v_0$, launch angle $0$, and launch height $y_0$, the position at time t is:
+\begin{align*}
+    x(t)=(v_0\cos\theta)t \quad (1) \\
+    y(t)=y_0 + (v_0\sin\theta)t - \frac{1}{2}gt^2 \quad (2)
+\end{align*}
+Combining the horizontal position function and the vertical displacement function yields the general parabolic trajectory equation seen below \cite{galileoproject, galileo}:
+\begin{equation*}
+y(x)=y_0 + x\tan\theta - \frac{g}{2v_0^2\cos^2\_0}x^2 \quad (3)
+\end{equation*}
+For launches and landings on level ground, setting the vertical displacement to zero yields the flight time   $t=\frac{2v_0\sin\theta}{g}$
+, and then using a double-angle identity you find the theoretical range:
+\begin{equation*}
+R = \frac{v_0^2 \sin(2\theta)}{g} \quad (4)
+\end{equation*}
+Equation (4) predicts that the farthest horizontal distance should occur at approximately 45°\cite{tartaglia}, and that two complementary angles $(\theta$ and $90^\circ - \theta)$ give the same range. When the projectile is launched from a height $y_0$ above the landing surface, the range becomes:
+\begin{equation*}
+R = \frac{v_0}{g}(v_0 \cos \theta \ + \sqrt{v_0^2\sin^2\theta\ + 2gy_0}) \quad [5]
+\end{equation*}
+and the maximum moves below 45°. This formulaic setup is the base for checking the experimental path and measured range values for all the different launch angles that were tested.
+
+\textbf{Hypothesis:}
+If a marble is launched from a spring-loaded launcher across a flat, tabletop surface at different angles, then the horizontal range R will depend on the launch angle  according to the kinematic equation (4). This model predicts that:
+The horizontal distance traveled before a projectile reaches the ground is proportional to $sin(2\theta)$ and is zero at 0° and 90°. Between those angles, it follows the shape of a sine curve.
+The maximum distance the marble can travel is reached when it is launched at 45°.
+Any complementary launch angles compared will produce equal ranges (ex. Launching at 5° \& 85°  will produce the same distance traveled), $R(\theta) = R(90^\circ - \theta)$, since $sin(2\theta) = sin(180^\circ - 2\theta)$.
+
+
+\section*{II. Materials and Methods}
+\textbf{A. Setup:}
+In our lab, a PASCO ME-6825 mini launcher, base plate, clamp, protractor, measuring tape, stainless steel marble with a radius of 8 mm, white paper, and blue carbon/graphite paper, found in the Amazon website, were used in this experiment. At the start of the experiment, the base plate was set exactly at the edge of the flat surfaced table, pointing away from people. It was then clamped firmly so that the position would be constant throughout the whole experiment. Then, the marble launcher was fixed to the right side of the base plate using a bolt, washer, and nut. Pliers were then used to screw the nut firmly. Then, we measured the horizontal distance from the edge of the base plate to the edge of the table (meters) and noted it. 
+Moreover, the total mass of nine marbles was measured using a balance, and the total mass was divided by nine to find the average mass of one marble (grams).
+
+\textbf{B. Launch tests}
+For each trial, using the same starting point, a marble was loaded at the first (weakest) spring setting, and the launcher was rotated to the target angle on the protractor. The protractor angle was determined by placing a weight (e.g. pencil) on the string of the protractor, which accurately depicted the angle change as launcher was rotated. Next, the string was pulled back fully and released 5 times for each angle. Five trials were conducted at each of the 12 distinct angles (0°, 7.5°, 15°, 22.5°, 30°, 37.5°, 45°, 52.5°, 60°, 67.5°, 75°, 82.5°). Specifically, before measuring the trials at each angle, we located the landing spot of the marble by measuring its distance from the base plate (meters). Then, we laid white paper with carbon paper on top at that landing spot and repeated the shot at the designated angles. This was done so that the marble would leave a blue mark at the precise location it landed on. We then measured the distance of the blue mark to the start of the launcher in meters using the measuring tape and recorded them. After all trials were conducted, all the equipment was put back in their respective places. The disassembly of the marble launcher was done by taking off the nut, washer, bolt, clamp, and then the base plate.
+
+\section*{III. Analysis}
+The experimental data plotted in Graph 1 follows a sinusoidal trend, which aligns with the theoretical range formula from Equation (4),$R = \frac{v_\theta^2 \sin(2\theta)}{g}$.  By applying the sinusoidal regression ($y=a\sin(2x)$) from Desmos \cite{desmos}, the curve models the projectile’s trajectory, supporting that the maximum range occurs near 45° and the complementary angles yield approximately symmetric horizontal displacements near the middle of the angle ranges. The amplitude, 1.63 m, represents the maximum possible range $\frac{v_0^2}{g}$. To check prediction 2 (maximum at 45°), the mean distance traveled at 45° (1.5948 m) was compared with 37.5°(1.5844 m), 52.5°(1.5463m), and 30° (1.4817 m). To check prediction 3, the mean ranges of each complementary pair were compared: 37.5° and 52.5° differed by 0.038, but there was a greater gap between 30°/60° with 0.152m, 0.243 m for 22.5°/67.5°, 0.278 m for 15°/75°, and 0.323 m for 7.5°/82.5°. 
+
+\section*{IV. Results}
+\textbf{Table 1.}
+The distance traveled (meters) by each marble with respect to its angle and the mean distance traveled and standard deviation are recorded below. 
+\begin{figure}[H]
+      \centering
+      \includegraphics[width=1\linewidth]{table1.png}
+  \end{figure}
+
+\textbf{Graph 1.}
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.9\linewidth]{graph1.png}
+    \caption{The horizontal range versus launch angle for marble projectile motion was plotted using Desmos. The graph represents the sinusoidal regression curve (y = asin(2x)) with an amplitude parameter of a = 1.63.}
+    \label{fig:desmos_graph}
+\end{figure}
+
+\section*{V. Discussion}
+\textbf{Tartaglia vs. Galileo:}
+Tartaglia’s hypothesis with regard to projectile motion states that objects move in a curved arc and then drop straight to the ground. Comparatively, Galileo’s hypothesis argued that a projectile moves in a parabolic path, and the horizontal distance equation derived from it predicts the sinusoidal trend as seen in Graph 1. 
+
+\begin{figure}[!htbp]
+    \centering
+    \includegraphics[width=0.5\linewidth]{Tart.jpg}
+    \caption{Tartaglia's projectile motion model. Source: Matteo Valleriani, "Tartaglia's Work on Theoretical Ballistics".
+}
+    \label{fig:tartaglia}
+\end{figure}
+
+\begin{figure}[!htbp]
+    \centering
+    \includegraphics[width=0.5\linewidth]{gal6.jpg}
+    \caption{Galileo's projectile motion trajectory model. Source: "Galileo's Background on Trajectories."}
+    \label{fig:Galileo}
+\end{figure}
+Tartaglia’s hypothesis about projectile motion states that objects travel along a curved path before dropping vertically to the ground. On the other hand, Galileo proposed that projectile motion follows a continuous parabolic trajectory, resulting from the combination of horizontal velocity and vertical acceleration. Our experiment results are consistent with Galileo’s model of projectile motion. To illustrate, as depicted in Graph 1, the horizontal range of the projectile marble increased as the launch angle approached 45° and decreased as the angle moved farther away from 45°. This supports the theoretical range equation, $R = \frac{v_\theta^2 \sin(2\theta)}{g}$ . This is because the range equation shows that the horizontal range depends on $sin(2\theta)$, which reaches its maximum value of 1 when the launch is 45° $(\sin(90^\circ)=1)$. Therefore, the equation predicts that the greatest horizontal range will occur at 45°, which agrees with our experimental results. In other words, this relationship is consistent with Galileo’s mathematical explanation of projectile motion shown in Figure 3 since our results show that the marble traveled the greatest horizontal distance at 45° (approx. 1.59 m), while the distance decreased and angles both below and above 45°, following the sinusoidal pattern predicted by the theoretical range equation(follows Galileo’s predicted relationship between launch and horizontal range). Ultimately, our range data is consistent with Galileo’s model, but because we only measured where the marble landed and not its flight path, our experiment does not directly test Tartaglia’s claim of the projectile transitioning into a vertical drop. 
+
+
+\section*{\normalsize VI. Sources of Experimental Error}
+The launch angle was measured using a plumb line on the included protractor. Between 0° and 82.5°, there was one outlier which corresponds to about 0.066m  from its expected value. We did not measure launch height, so our fitted value 0.091 ± 0.013 m is an estimate. Launch height (which the equations do not take into account) tends to increase the distance traveled on the shortest and longest flights, bringing the angle with the maximum distance traveled below 45°. Air resistance (which the equations also do not take into account) tends to decrease the distance traveled, especially on the longest flights. The launcher also varied from shot to shot, at most 30° (s.d. 0.0357 m) to 52.5° (s.d. 0.0268 m). Additionally, the marble's bouncing or rolling after making initial contact may have smeared the carbon-paper marks. Lastly, five trials per angle is a small number and this limits how precisely each mean range is known. 
+Potential follow-up experiments could film the flight at 120 fps or higher to track the marble and recover the entire flight path. They could also measure the launch height, employ a digital angle gauge, increase the number of shots per launch angle, and repeat at more powerful spring levels to see how drag increases with speed.
+
+
+\section*{VII. Acknowledgements}
+Thank you, Mrs. J. Komitas and the Science and Engineering Magnet Program, for providing us with the resources and lab space to conduct our research. Lucy Gulley carried out the experiment, recorded distances, wrote the discussion and acknowledgements. Bheshaja Koduri wrote the methodology, sources of experimental error, and did the statistical analysis. Hailey Perle also carried out the experiment and wrote the abstract. Neha Selvadhurai graphed data, recorded results, and researched alternative methods for deriving the projectile motion. 
+
+\bibliographystyle{unsrt}
+\bibliography{references}
+
+\end{document}
